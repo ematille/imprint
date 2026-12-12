@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imprint</title>
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<meta name="description" content="Turn a Word manuscript into a polished ebook for Kindle, Apple Books, Kobo and Google Play.">
+  <script type="module" crossorigin src="./assets/index-CowmHgeV.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BRBXsnOm.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn nav-toggle" data-action="toggle-nav" aria-label="Show book parts">☰</button>
+  <div class="brand"><span class="logo" aria-hidden="true"></span><span class="app-name">Imprint</span><span id="book-title">Loading…</span></div>
+  <span id="save-state" class="save-state" aria-live="polite"></span>
+  <nav class="actions" aria-label="File">
+    <button data-action="new">New</button>
+    <button data-action="import" class="accent-outline">Import Word</button>
+    <button data-action="open">Open</button>
+    <button data-action="save">Save</button>
+    <div class="menu">
+      <button id="export-btn" class="primary" aria-haspopup="true">Export</button>
+      <div id="export-menu" class="menu-pop" hidden>
+        <button data-action="export-ebook-all"><b>Every store</b><span>One EPUB per store, in a zip</span></button>
+        <button data-action="export-ebook-kindle"><b>Kindle</b><span>EPUB to upload to KDP</span></button>
+        <button data-action="export-ebook-apple"><b>Apple Books</b><span>EPUB with Apple links</span></button>
+        <button data-action="export-ebook-kobo"><b>Kobo</b><span>EPUB with Kobo links</span></button>
+        <button data-action="export-ebook-bn"><b>Barnes &amp; Noble</b><span>EPUB with B&amp;N links</span></button>
+        <button data-action="export-ebook-google"><b>Google Play</b><span>EPUB with Google Play links</span></button>
+        <button data-action="export-ebook-generic"><b>Everywhere else</b><span>EPUB with universal links, for aggregators</span></button>
+        <button data-action="export-print"><b>Paperback</b><span>Print PDF to upload to KDP</span></button>
+        <button data-action="sample"><b>Sample book</b><span>Open the sample to try things out</span></button>
+      </div>
+    </div>
+    <div class="menu">
+      <button id="help-btn" aria-haspopup="true">Help</button>
+      <div id="help-menu" class="menu-pop menu-right" hidden>
+        <button data-action="help-open"><b>Help pages</b><span>How each part of Imprint works</span></button>
+        <button data-action="feedback"><b>Send feedback</b><span>Tell the maker what to fix or add</span></button>
+        <button data-action="report-problem"><b>Report a problem</b><span>Read the error report first. It never holds book text.</span></button>
+        <button data-action="tip"><b>Leave a tip</b><span>Imprint is free. Tips keep it going.</span></button>
+        <p class="menu-note" id="app-version"></p>
+      </div>
+    </div>
+    <button class="icon-btn" data-action="toggle-preview" aria-label="Show or hide the preview" title="Preview">◧</button>
+  </nav>
+</header>
+<div class="layout">
+  <aside id="nav" class="sidebar" aria-label="Book parts"></aside>
+  <main id="main" class="main"></main>
+  <section class="preview" aria-label="Preview">
+    <div class="preview-bar"><span>Preview</span><div id="preview-controls"></div></div>
+    <div id="preview-stage" class="preview-stage">
+      <div id="device" class="device"><iframe id="preview-frame" title="Ebook preview" sandbox="allow-same-origin"></iframe></div>
+      <div id="print-view" class="print-view" hidden>
+        <div id="spread" class="spread" tabindex="0" aria-label="Print pages"></div>
+        <div class="print-nav"><button data-action="print-prev" aria-label="Previous pages">‹</button><span id="print-pos"></span><button data-action="print-next" aria-label="Next pages">›</button></div>
+        <p id="print-status" class="print-status" role="status"></p>
+      </div>
+    </div>
+  </section>
+</div>
+<footer class="statusbar"><span id="word-count"></span><span>Your book stays in this browser. Nothing is uploaded.</span></footer>
+<dialog id="dialog"></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<div id="busy" class="busy" hidden><div class="spinner"></div><p>Reading your manuscript…</p></div>
+</body>
+</html>

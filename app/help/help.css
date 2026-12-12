@@ -1,0 +1,29 @@
+:root { color-scheme: light dark; --bg: light-dark(#fff, #17181c); --side: light-dark(#f4f4f1, #1e1f24); --ink: light-dark(#1d1e24, #e8e8ec);
+  --muted: light-dark(#6a6b73, #9a9ba4); --line: light-dark(#dddcd6, #30323a); --accent: light-dark(#1f5f5b, #6cc7bd); --soft: light-dark(#e2efed, #1f3331); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--accent); }
+.top { display: flex; align-items: center; justify-content: space-between; padding: 12px 24px; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); text-decoration: none; font-size: 18px; }
+.brand span:last-child { color: var(--muted); font-weight: 400; }
+.logo { width: 22px; height: 22px; border-radius: 5px; background: linear-gradient(135deg, var(--accent), light-dark(#3f8f88, #a3e3db)); }
+.open-app { padding: 7px 14px; border-radius: 8px; background: var(--accent); color: var(--bg); text-decoration: none; font-weight: 600; }
+.wrap { display: grid; grid-template-columns: 230px minmax(0, 720px); gap: 40px; max-width: 1040px; margin: 0 auto; padding: 32px 24px 48px; }
+.side ul { list-style: none; margin: 0; padding: 0; position: sticky; top: 20px; }
+.side a { display: block; padding: 6px 10px; border-radius: 6px; color: var(--ink); text-decoration: none; }
+.side a:hover, .side a[aria-current] { background: var(--soft); color: var(--accent); }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 32px 0 8px; }
+h3 { font-size: 17px; margin: 22px 0 4px; }
+.lede { color: var(--muted); font-size: 18px; margin-top: 0; }
+kbd { font: inherit; font-weight: 600; padding: 1px 6px; border: 1px solid var(--line); border-radius: 5px; background: var(--side); }
+code { background: var(--side); padding: 1px 5px; border-radius: 4px; }
+dt { font-weight: 600; margin-top: 14px; }
+dd { margin: 2px 0 0; }
+.steps li { margin-bottom: 12px; }
+.cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.cards a { display: grid; gap: 4px; height: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; color: var(--ink); }
+.cards a:hover { border-color: var(--accent); }
+.cards span { color: var(--muted); font-size: 14px; }
+.foot { border-top: 1px solid var(--line); padding: 20px 24px; color: var(--muted); font-size: 14px; text-align: center; }
+@media (max-width: 760px) { .wrap { grid-template-columns: 1fr; gap: 16px; } .side ul { position: static; display: flex; flex-wrap: wrap; gap: 4px; } }
