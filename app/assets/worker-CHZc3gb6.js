@@ -96,7 +96,7 @@ var e=new URL(`Alegreya_400Regular-C1amFdyw.ttf`,import.meta.url).href,t=new URL
   size: L.size * 1pt,
   lang: m.lang,
   hyphenate: not large,
-  costs: (widow: 500%, orphan: 500%, hyphenation: 120%, runt: 140%),
+  costs: (widow: 500%, orphan: 500%, hyphenation: 120%, runt: 300%),
 )
 #set text(region: m.region) if m.region != ""
 #set footnote.entry(separator: line(length: 25%, stroke: 0.4pt), gap: 0.4em, indent: 0pt)
@@ -105,7 +105,10 @@ var e=new URL(`Alegreya_400Regular-C1amFdyw.ttf`,import.meta.url).href,t=new URL
 #show footnote.entry: set par.line(numbering: none)
 // For balancing facing pages, each line can report where it landed.
 #set par.line(numbering: n => context [#metadata((p: here().page(), y: here().position().y.pt()))<ln>]) if probe
-#set par(justify: not large, linebreaks: "optimized", leading: lead, spacing: lead, first-line-indent: (amount: indent, all: true))
+// Justified lines may also adjust letter spacing by a hair, the way professional layout tools
+// do, so no line has to take all its slack in the gaps between words.
+#set par(justify: not large, linebreaks: "optimized", leading: lead, spacing: lead, first-line-indent: (amount: indent, all: true),
+  justification-limits: (spacing: (min: 80%, max: 133%), tracking: (min: -0.015em, max: 0.03em)))
 #show heading: it => it.body
 
 // ---------- inline text ----------
