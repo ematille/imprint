@@ -39,6 +39,9 @@
 <p>Open the Kindle file in Kindle Previewer, Amazon’s free app, and page through it on a few devices. That’s the closest look you’ll get to what readers see.</p>
 <h2>What every file has</h2>
 <p>A table of contents, the book’s language, alt text for pictures, and the accessibility details stores ask for. Each file passes EPUBCheck, the check the stores themselves run.</p>
+<h2>The EPUB check after each export</h2>
+<p>Once your ebook downloads, Imprint checks the file against EPUBCheck’s rules, right here in your browser. The book never leaves your computer for this. If the file passes, you’ll see “passed the EPUB check”. If anything turns up, Imprint lists it with where in the file it is.</p>
+<p>The check never stops a download. It’s a careful copy of EPUBCheck’s rules (<a href="https://github.com/likecoin/epubcheck-ts">epubcheck-ts</a>), not the official tool, so on rare occasions the two disagree. If a store rejects a file, please send feedback with the lines the check showed. <a href="../epub-check-licenses.txt">Licenses for the EPUB check</a>.</p>
 </main>
 </div>
 <footer class="foot"><p>Imprint is free. If it saved you time, you can <a href="https://ko-fi.com/ematille">leave a tip on Ko-fi</a>.
