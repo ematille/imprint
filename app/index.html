@@ -9,11 +9,11 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <meta name="theme-color" content="#1f5957">
 <meta name="description" content="Turn a Word manuscript into a polished ebook for Kindle, Apple Books, Kobo and Google Play.">
-  <script type="module" crossorigin src="./assets/index-C6P4I8Lp.js"></script>
+  <script type="module" crossorigin src="./assets/index-BBPacEv6.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-CRPlNszT.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-DUTjbZNf.js">
   <link rel="modulepreload" crossorigin href="./assets/manuscript-Yl2TiVpQ.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CQ4MPHW2.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-D3ywkhgH.css">
 </head>
 <body>
 <header class="topbar">
@@ -36,6 +36,7 @@
       <button id="export-btn" class="primary" aria-haspopup="menu" aria-expanded="false" aria-controls="export-menu">Export</button>
       <div id="export-menu" class="menu-pop" role="menu" aria-labelledby="export-btn" hidden>
         <button role="menuitem" tabindex="-1" data-action="export-release-packet" class="menu-featured"><b>Release Packet (.zip)</b><span>All store EPUBs, print PDF, cover guide &amp; reports</span></button>
+        <div class="menu-heading" role="presentation">Finished editions</div>
         <button role="menuitem" tabindex="-1" data-action="export-ebook-all"><b>Every store</b><span>One EPUB per store, in a zip</span></button>
         <details class="menu-sub">
           <summary>Ebook for one store</summary>
@@ -50,6 +51,10 @@
         </details>
         <button role="menuitem" tabindex="-1" data-action="export-print"><b>Print PDF</b><span>Interior for your printer</span></button>
         <button role="menuitem" tabindex="-1" data-action="cover-svg"><b>Cover template (.svg)</b><span>Design guide</span></button>
+        <div class="menu-heading" role="presentation">Editorial copies</div>
+        <button role="menuitem" tabindex="-1" data-action="export-manuscript"><b>Editable manuscript</b><span>Word, Markdown or plain text</span></button>
+        <div class="menu-heading" role="presentation">Launch materials</div>
+        <button role="menuitem" tabindex="-1" data-action="download-listing-sheet"><b>Store listing sheet</b><span>Metadata, keywords and descriptions</span></button>
         <details class="menu-sub">
           <summary>Sample &amp; Advance Copy</summary>
           <div class="menu-sub-list">
@@ -58,13 +63,14 @@
             <button role="menuitem" tabindex="-1" data-action="export-arc-print"><b>Advance Reader Copy (Print PDF)</b><span>Stamped proof interior</span></button>
           </div>
         </details>
-        <button role="menuitem" tabindex="-1" data-action="export-manuscript"><b>Editable manuscript</b><span>Word, Markdown or plain text</span></button>
+
       </div>
     </div>
     <div class="menu">
       <button id="help-btn" aria-haspopup="menu" aria-expanded="false" aria-controls="help-menu">Help</button>
       <div id="help-menu" class="menu-pop menu-right" role="menu" aria-labelledby="help-btn" hidden>
         <button role="menuitem" tabindex="-1" data-action="sample"><b>Sample book</b><span>Open the sample to try things out</span></button>
+        <button role="menuitem" tabindex="-1" data-action="commands"><b>Quick actions</b><span>Search commands and shortcuts · ⌘/Ctrl K</span></button>
         <button role="menuitem" tabindex="-1" data-action="help-open"><b>Help pages</b><span>How each part of Imprint works</span></button>
         <button role="menuitem" tabindex="-1" data-action="feedback"><b>Send feedback</b><span>Tell the maker what to fix or add</span></button>
         <button role="menuitem" tabindex="-1" data-action="report-problem"><b>Report a problem</b><span>Read the error report first. It never holds book text.</span></button>
@@ -94,7 +100,12 @@
 <nav class="phone-tabs" aria-label="Workspace">
 <button data-action="library">Books</button><button data-action="toggle-nav">Chapters</button><button data-action="edit-current">Edit</button><button data-action="toggle-preview">Preview</button><button data-kind="check">Checks</button>
 </nav>
-<footer class="statusbar"><span id="word-count"></span><span id="mobile-state" role="status"></span><span id="offline-state">Your book stays in this browser. Nothing is uploaded.</span></footer>
+<footer class="statusbar"><button id="progress-toggle" data-action="progress" aria-controls="step-bar" aria-expanded="true" title="Show or hide book progress">Progress</button><span id="word-count"></span><span id="reading-time"></span><span id="mobile-state" role="status"></span><span id="offline-state">Your book stays in this browser. Nothing is uploaded.</span></footer>
+<div id="selection-tools" role="group" aria-label="Format selection" hidden>
+  <button data-cmd="bold" aria-label="Bold" title="Bold"><b>B</b></button>
+  <button data-cmd="italic" aria-label="Italic" title="Italic"><i>I</i></button>
+  <button data-cmd="link">Link</button>
+</div>
 <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
 <div id="toast" class="toast" role="status" hidden></div>
 <div id="busy" class="busy" hidden><div class="spinner"></div><p>Reading your manuscript…</p></div>
