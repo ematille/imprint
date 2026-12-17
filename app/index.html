@@ -6,10 +6,10 @@
 <title>Imprint</title>
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <meta name="description" content="Turn a Word manuscript into a polished ebook for Kindle, Apple Books, Kobo and Google Play.">
-  <script type="module" crossorigin src="./assets/index-Dgiu6Nhk.js"></script>
+  <script type="module" crossorigin src="./assets/index-BKJcCGHJ.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-CRPlNszT.js">
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-DUTjbZNf.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CYeefhcR.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-Cay1NXfv.css">
 </head>
 <body>
 <header class="topbar">
@@ -33,12 +33,17 @@
       <div id="export-menu" class="menu-pop" role="menu" aria-labelledby="export-btn" hidden>
         <button role="menuitem" tabindex="-1" data-action="export-release-packet" class="menu-featured"><b>Release Packet (.zip)</b><span>All store EPUBs, print PDF, cover guide &amp; reports</span></button>
         <button role="menuitem" tabindex="-1" data-action="export-ebook-all"><b>Every store</b><span>One EPUB per store, in a zip</span></button>
-        <button role="menuitem" tabindex="-1" data-action="export-ebook-kindle"><b>Kindle</b><span>EPUB to upload to KDP</span></button>
-        <button role="menuitem" tabindex="-1" data-action="export-ebook-apple"><b>Apple Books</b><span>EPUB with Apple links</span></button>
-        <button role="menuitem" tabindex="-1" data-action="export-ebook-kobo"><b>Kobo</b><span>EPUB with Kobo links</span></button>
-        <button role="menuitem" tabindex="-1" data-action="export-ebook-bn"><b>Barnes &amp; Noble</b><span>EPUB with B&amp;N links</span></button>
-        <button role="menuitem" tabindex="-1" data-action="export-ebook-google"><b>Google Play</b><span>EPUB with Google Play links</span></button>
-        <button role="menuitem" tabindex="-1" data-action="export-ebook-generic"><b>Everywhere else</b><span>EPUB with universal links, for aggregators</span></button>
+        <details class="menu-sub">
+          <summary>Ebook for one store</summary>
+          <div class="menu-sub-list">
+            <button role="menuitem" tabindex="-1" data-action="export-ebook-kindle"><b>Kindle</b><span>EPUB to upload to KDP</span></button>
+            <button role="menuitem" tabindex="-1" data-action="export-ebook-apple"><b>Apple Books</b><span>EPUB with Apple links</span></button>
+            <button role="menuitem" tabindex="-1" data-action="export-ebook-kobo"><b>Kobo</b><span>EPUB with Kobo links</span></button>
+            <button role="menuitem" tabindex="-1" data-action="export-ebook-bn"><b>Barnes &amp; Noble</b><span>EPUB with B&amp;N links</span></button>
+            <button role="menuitem" tabindex="-1" data-action="export-ebook-google"><b>Google Play</b><span>EPUB with Google Play links</span></button>
+            <button role="menuitem" tabindex="-1" data-action="export-ebook-generic"><b>Everywhere else</b><span>EPUB with universal links, for aggregators</span></button>
+          </div>
+        </details>
         <button role="menuitem" tabindex="-1" data-action="export-print"><b>Print PDF</b><span>Interior for your printer</span></button>
         <button role="menuitem" tabindex="-1" data-action="cover-svg"><b>Cover template (.svg)</b><span>Design guide</span></button>
         <button role="menuitem" tabindex="-1" data-action="export-manuscript"><b>Editable manuscript</b><span>Word, Markdown or plain text</span></button>
