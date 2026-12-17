@@ -1,20 +1,20 @@
 // Generated at build time by scripts/sw.mjs. Do not edit by hand.
-const VERSION = "a1965eb9cc14";
+const VERSION = "7c66ddf92913";
 const PRINT_VERSION = "375ac558dc72";
 const CORE_ASSETS = [
   "./apple-touch-icon.png",
   "./assets/__vite-browser-external-CbPj5M-i.js",
-  "./assets/dist-2o1HmqDy.js",
   "./assets/dist-CENHoLiH.js",
+  "./assets/dist-DNgBqzwp.js",
   "./assets/harrow-map-Diq2t8tZ.png",
-  "./assets/index-C4EtAe2g.js",
-  "./assets/index-CiFjt_FE.css",
+  "./assets/index-C6P4I8Lp.js",
+  "./assets/index-CQ4MPHW2.css",
   "./assets/lib-BPyKoVGD.js",
-  "./assets/manuscript-DA8HIuLF.js",
-  "./assets/manuscript-zkM-tYZL.js",
+  "./assets/manuscript-D57g6VjJ.js",
+  "./assets/manuscript-Yl2TiVpQ.js",
   "./assets/preload-helper-DUTjbZNf.js",
   "./assets/rolldown-runtime-CRPlNszT.js",
-  "./assets/worker-Cz4zY4OW.js",
+  "./assets/worker-DJBLrhjQ.js",
   "./favicon.svg",
   "./help/ebooks.html",
   "./help/editing.html",

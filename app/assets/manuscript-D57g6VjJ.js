@@ -1,0 +1,1 @@
+export{t as manuscriptDocx,n as manuscriptText}from"./manuscript-Yl2TiVpQ.js";
