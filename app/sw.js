@@ -1,5 +1,5 @@
 // Generated at build time by scripts/sw.mjs. Do not edit by hand.
-const VERSION = "27f13f5d6f52";
+const VERSION = "d0c3ab51cede";
 const PRINT_VERSION = "375ac558dc72";
 const CORE_ASSETS = [
   "./apple-touch-icon.png",
@@ -7,12 +7,14 @@ const CORE_ASSETS = [
   "./assets/dist-CENHoLiH.js",
   "./assets/dist-DNgBqzwp.js",
   "./assets/harrow-map-Diq2t8tZ.png",
-  "./assets/index-BBPacEv6.js",
-  "./assets/index-D3ywkhgH.css",
+  "./assets/index-BB3RfIkJ.js",
+  "./assets/index-C7x8esbQ.css",
   "./assets/lib-BPyKoVGD.js",
   "./assets/manuscript-D57g6VjJ.js",
   "./assets/manuscript-Yl2TiVpQ.js",
   "./assets/preload-helper-DUTjbZNf.js",
+  "./assets/print-D9kpBf2G.js",
+  "./assets/proof-Cr0RZPe0.js",
   "./assets/rolldown-runtime-CRPlNszT.js",
   "./assets/worker-DJBLrhjQ.js",
   "./favicon.svg",
